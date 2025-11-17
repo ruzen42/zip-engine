@@ -1,0 +1,57 @@
+name:                zip-engine
+version:             0.1.0.0
+github:              "ruzen42/zip-engine"
+license:             BSD-3-Clause
+author:              "Jaroslav Mihajlenko"
+maintainer:          "malledeferlive@gmail.com"
+copyright:           "GPLv3"
+
+extra-source-files:
+- README.md
+- CHANGELOG.md
+
+synopsis:            Game engine on SDL2
+category:            System
+
+description:         Please see the README on GitHub at <https://github.com/ruzen42/zip-engine#readme>
+
+dependencies:
+- base >= 4.7 && < 5
+- sdl2
+
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-export-lists
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+library:
+  source-dirs: src
+
+executables:
+  zip-engine-exe:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - zip-engine
+
+tests:
+  zip-engine-test:
+    main:                Spec.hs
+    source-dirs:         test
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - zip-engine
