@@ -6,7 +6,9 @@ cabal-version: 2.2
 
 name:           zip-engine
 version:        0.1.0.0
+synopsis:       Game engine on SDL2
 description:    Please see the README on GitHub at <https://github.com/ruzen42/zip-engine#readme>
+category:       System
 homepage:       https://github.com/ruzen42/zip-engine#readme
 bug-reports:    https://github.com/ruzen42/zip-engine/issues
 author:         Jaroslav Mihajlenko
@@ -35,6 +37,7 @@ library
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
   build-depends:
       base >=4.7 && <5
+    , sdl2
   default-language: Haskell2010
 
 executable zip-engine-exe
@@ -48,6 +51,7 @@ executable zip-engine-exe
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base >=4.7 && <5
+    , sdl2
     , zip-engine
   default-language: Haskell2010
 
@@ -63,5 +67,6 @@ test-suite zip-engine-test
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base >=4.7 && <5
+    , sdl2
     , zip-engine
   default-language: Haskell2010
