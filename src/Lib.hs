@@ -7,11 +7,10 @@ import SDL
 import Linear ()
 import Control.Monad (unless)
 
-
 openWindow :: IO ()
 openWindow = do
   initializeAll
-  window <- createWindow "Zip Engine" defaultWindow
+  window <- createWindow "Zip Engine" defaultWindow { windowInitialSize = V2 400 300 }
   renderer <- createRenderer window (-1) defaultRenderer
   appLoop renderer
   destroyWindow window
@@ -26,7 +25,9 @@ appLoop renderer = do
             keysymKeycode (keyboardEventKeysym keyboardEvent) == KeycodeQ
           _ -> False
       qPressed = any eventIsQPress events
-  rendererDrawColor renderer $= V4 0 20 20 20
+  rendererDrawColor renderer $= V4 26 27 38 20
   clear renderer
   present renderer
   unless qPressed (appLoop renderer)
+
+
