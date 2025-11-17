@@ -23,6 +23,7 @@
             pkgs.git
             pkgs.zlib
             pkgs.SDL2
+            pkgs.SDL2.dev
             pkgs.pkg-config
           ];
         };

@@ -9,5 +9,7 @@ pkgs.mkShell {
 
   shellHook = ''
     export PKG_CONFIG_PATH=${pkgs.SDL2.dev}/lib/pkgconfig
+    export DISPLAY=${builtins.getEnv "DISPLAY"}
+    export XAUTHORITY=${builtins.getEnv "XAUTHORITY"}
   '';
 }

@@ -37,10 +37,11 @@ library
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
   build-depends:
       base >=4.7 && <5
+    , linear
     , sdl2
   default-language: Haskell2010
 
-executable zip-engine-exe
+executable zip-engine
   main-is: Main.hs
   other-modules:
       Paths_zip_engine
@@ -51,6 +52,7 @@ executable zip-engine-exe
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base >=4.7 && <5
+    , linear
     , sdl2
     , zip-engine
   default-language: Haskell2010
@@ -67,6 +69,7 @@ test-suite zip-engine-test
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       base >=4.7 && <5
+    , linear
     , sdl2
     , zip-engine
   default-language: Haskell2010
